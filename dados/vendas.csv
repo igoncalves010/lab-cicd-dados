@@ -7,3 +7,5 @@ id,data,pais,produto,quantidade,preco
 6,2026-01-10,Argentina,Luva,3,80.00
 7,2026-01-11,Chile,Capacete,2,150.00
 8,2026-01-12,Brasil,Garrafa,4,25.00
+9,2026-02-01,Brasil,Luva,-2,80.00
+8,2026-01-12,Brasil,Garrafa,4,25.00
